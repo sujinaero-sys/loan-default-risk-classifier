@@ -1,0 +1,25 @@
+random_state: 42
+
+test_size: 0.20
+
+cv_folds: 5
+
+smote:
+  sampling_strategy: auto
+  random_state: 42
+
+models:
+  logistic_regression:
+    enabled: true
+
+  decision_tree:
+    enabled: true
+
+  random_forest:
+    enabled: true
+
+  gradient_boosting:
+    enabled: true
+
+  xgboost:
+    enabled: true

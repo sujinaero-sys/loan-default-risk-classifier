@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "loan-default-risk-classifier"
+version = "0.1.0"
+description = "End-to-end machine learning pipeline for loan default risk classification"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "pandas",
+    "scikit-learn",
+    "imbalanced-learn",
+    "matplotlib",
+    "seaborn",
+    "jupyter",
+    "joblib",
+    "pyyaml",
+    "xgboost",
+    "openpyxl",
+    "pytest"
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

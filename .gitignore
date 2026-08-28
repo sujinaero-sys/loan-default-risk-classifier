@@ -1,0 +1,38 @@
+__pycache__/
+*.py[cod]
+*.class
+
+.venv/
+venv/
+env/
+ENV/
+
+.ipynb_checkpoints/
+
+# Data
+data/raw/*
+data/processed/*
+
+# Models
+models/*.pkl
+models/*.joblib
+
+# Reports
+reports/*.html
+reports/*.csv
+
+# Figures
+figures/*.png
+figures/*.jpg
+figures/*.jpeg
+
+# Environment
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
